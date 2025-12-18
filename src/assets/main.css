@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@layer base {
+  h1 {
+    @apply text-3xl md:text-4xl font-semibold tracking-tight;
+  }
+
+  h2 {
+    @apply text-2xl md:text-3xl font-semibold tracking-tight;
+  }
+
+  h3 {
+    @apply text-xl font-medium;
+  }
+
+  p {
+    @apply text-gray-600 leading-relaxed;
+  }
+}
+
+/* Page transition */
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.page-enter-from {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.page-leave-to {
+  opacity: 0;
+  transform: translateY(-8px);
+}
+
+/* Bottom sheet animation */
+.sheet-enter-active,
+.sheet-leave-active {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.sheet-enter-from {
+  transform: translateY(100%);
+  opacity: 0;
+}
+
+.sheet-leave-to {
+  transform: translateY(100%);
+  opacity: 0;
+}
