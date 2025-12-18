@@ -7,11 +7,11 @@
 
       <!-- Desktop -->
       <nav class="hidden md:flex gap-6 text-sm items-center">
-        <NavLink name="home">{{ $t('nav.home') }}</NavLink>
-        <NavLink name="gallery">{{ $t('nav.gallery') }}</NavLink>
-        <NavLink name="info">{{ $t('nav.info') }}</NavLink>
-        <NavLink name="location">{{ $t('nav.location') }}</NavLink>
-        <NavLink name="book">{{ $t('nav.book') }}</NavLink>
+        <Navlink name="home">{{ $t('nav.home') }}</Navlink>
+        <Navlink name="gallery">{{ $t('nav.gallery') }}</Navlink>
+        <Navlink name="info">{{ $t('nav.info') }}</Navlink>
+        <Navlink name="location">{{ $t('nav.location') }}</Navlink>
+        <Navlink name="book">{{ $t('nav.book') }}</Navlink>
 
         <LanguageSwitch />
       </nav>
@@ -32,11 +32,11 @@
     <!-- Mobile menu -->
     <div v-if="open" class="md:hidden border-t bg-white">
       <nav class="flex flex-col px-4 py-4 gap-3">
-        <NavLink name="home" @click="open = false">{{ $t('nav.home') }}</NavLink>
-        <NavLink name="gallery" @click="open = false">{{ $t('nav.gallery') }}</NavLink>
-        <NavLink name="info" @click="open = false">{{ $t('nav.info') }}</NavLink>
-        <NavLink name="location" @click="open = false">{{ $t('nav.location') }}</NavLink>
-        <NavLink name="book" @click="open = false">{{ $t('nav.book') }}</NavLink>
+        <Navlink name="home" @click="open = false">{{ $t('nav.home') }}</Navlink>
+        <Navlink name="gallery" @click="open = false">{{ $t('nav.gallery') }}</Navlink>
+        <Navlink name="info" @click="open = false">{{ $t('nav.info') }}</Navlink>
+        <Navlink name="location" @click="open = false">{{ $t('nav.location') }}</Navlink>
+        <Navlink name="book" @click="open = false">{{ $t('nav.book') }}</Navlink>
 
         <LanguageSwitch class="mt-4 self-start" />
       </nav>
@@ -47,7 +47,7 @@
 <script setup>
 import { ref, computed, watch } from 'vue'
 import { useRoute } from 'vue-router'
-import NavLink from './NavLink.vue'
+import Navlink from './Navlink.vue'
 import LanguageSwitch from './LanguageSwitch.vue'
 
 const open = ref(false)
